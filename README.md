@@ -4,10 +4,10 @@
 <p align="center"><a href="https://clankclankclankclank.github.io/addrscan/"><strong>Open Addrscan</strong></a></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+  <img src="branding/badges/html.svg" alt="HTML5">
+  <img src="branding/badges/css.svg" alt="CSS">
+  <img src="branding/badges/js.svg" alt="JavaScript">
+  <img src="branding/badges/node.svg" alt="Node.js">
 </p>
 
 ## What you can do
