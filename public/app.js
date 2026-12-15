@@ -179,7 +179,7 @@ form.addEventListener('submit', async event => {
   const nextPhase = setTimeout(() => { phase.textContent = 'Waiting for provider responses…'; }, 500);
   try {
     const params = new URLSearchParams({ address: value, network: network.value });
-    const lookup = fetch(`/api/check?${params}`).then(async response => {
+    const lookup = fetch(`/api/check?${params}`, { signal: AbortSignal.timeout(20000) }).then(async response => {
       const result = await response.json();
       if (!response.ok) throw new Error(result.error);
       return result;
