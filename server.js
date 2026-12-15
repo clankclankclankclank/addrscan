@@ -168,6 +168,10 @@ if (process.argv.includes('--smoke')) {
   }
 } else {
   const port = Number(process.env.PORT || 4317);
+  if (!Number.isInteger(port) || port < 1 || port > 65535) {
+    console.error('PORT must be an integer between 1 and 65535.');
+    process.exit(1);
+  }
   createServer(async (req, res) => {
     try {
       if (req.method !== 'GET') return json(res, 405, { error: 'Only GET is supported.' });
