@@ -21,7 +21,9 @@ async function loadNetworks() {
     const response = await fetch('/api/networks');
     if (!response.ok) throw new Error();
     const supported = await response.json();
+    const selected = network.value;
     network.replaceChildren(...supported.map(({ id, name }) => new Option(name, id)));
+    if (supported.some(({ id }) => id === selected)) network.value = selected;
   } catch {
     status.textContent = 'The network list is unavailable. Ethereum lookup is still available.';
   }
