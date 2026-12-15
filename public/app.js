@@ -48,7 +48,7 @@ for (const step of [0, 1, 2, 7, 8, 3, 6, 5, 4]) {
 // Adapted from Spendbay's React Bits Count Up. Keep the exact value accessible.
 function animateBalance(element, { atomic, decimals, unit }) {
   if (reducedMotion.matches) return;
-  const units = BigInt(atomic) / 10n ** BigInt(decimals - 4);
+  const units = decimals >= 4 ? BigInt(atomic) / 10n ** BigInt(decimals - 4) : BigInt(atomic) * 10n ** BigInt(4 - decimals);
   if (units === 0n) return;
   const exact = element.textContent;
   const accessible = document.createElement('span');
