@@ -80,6 +80,7 @@ async function getBalance(address, network) {
 
 function formatBalance(raw, decimals, unit) {
   const atomic = BigInt(raw).toString();
+  if (decimals === 0) return { atomic, amount: atomic, decimals, unit };
   const digits = atomic.padStart(decimals + 1, '0');
   const fraction = digits.slice(-decimals).replace(/0+$/, '');
   const amount = digits.slice(0, -decimals) + (fraction ? `.${fraction}` : '');
